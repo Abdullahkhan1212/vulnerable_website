@@ -1,0 +1,23 @@
+# 🔥 VULNERABILITY: Allowing execution of uploaded PHP files
+# 🔥 VULNERABLE: Uploaded PHP shell can execute!
+
+# 🔥 VULNERABLE: No restrictions
+Options +Indexes
+DirectoryIndex index.php
+
+# 🔥 VULNERABLE: All file types allowed
+AddType application/x-httpd-php .php .php3 .php4 .php5 .phtml
+
+# 🔥 VULNERABLE: No MIME type validation
+<FilesMatch "\.(php|php3|php4|php5|phtml)$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
+
+# 🔥 VULNERABLE: Directory listing enabled
+Options +Indexes
+
+# 🔥 VULNERABLE: No security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "DENY"
+</IfModule>

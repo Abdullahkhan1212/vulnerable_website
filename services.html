@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - SecureWeb</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h1>🔒 SecureWeb</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.php">Login</a></li>
+        </ul>
+    </nav>
+
+    <section class="services-hero">
+        <div class="services-hero-content">
+            <h1>🚀 Our Services</h1>
+            <p>Comprehensive cybersecurity solutions for your organization</p>
+        </div>
+    </section>
+
+    <section class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3>Security Assessment</h3>
+            <p>Identify vulnerabilities in your systems with our comprehensive security assessment services.</p>
+            <ul class="service-features">
+                <li>✅ Vulnerability Scanning</li>
+                <li>✅ Risk Assessment</li>
+                <li>✅ Compliance Checking</li>
+            </ul>
+            <a href="contact.html" class="service-btn">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔐</div>
+            <h3>Penetration Testing</h3>
+            <p>Simulate real-world attacks to identify security weaknesses before attackers do.</p>
+            <ul class="service-features">
+                <li>✅ Network Testing</li>
+                <li>✅ Web Application Testing</li>
+                <li>✅ Social Engineering</li>
+            </ul>
+            <a href="contact.html" class="service-btn">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📊</div>
+            <h3>Compliance Audit</h3>
+            <p>Ensure your organization meets industry security standards and regulations.</p>
+            <ul class="service-features">
+                <li>✅ ISO 27001</li>
+                <li>✅ GDPR Compliance</li>
+                <li>✅ PCI DSS</li>
+            </ul>
+            <a href="contact.html" class="service-btn">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Security Training</h3>
+            <p>Educate your team with our comprehensive cybersecurity awareness training programs.</p>
+            <ul class="service-features">
+                <li>✅ Employee Training</li>
+                <li>✅ Phishing Simulations</li>
+                <li>✅ Incident Response</li>
+            </ul>
+            <a href="contact.html" class="service-btn">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">☁️</div>
+            <h3>Cloud Security</h3>
+            <p>Secure your cloud infrastructure with our specialized cloud security solutions.</p>
+            <ul class="service-features">
+                <li>✅ AWS Security</li>
+                <li>✅ Azure Security</li>
+                <li>✅ GCP Security</li>
+            </ul>
+            <a href="contact.html" class="service-btn">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Mobile Security</h3>
+            <p>Protect your mobile applications and devices from threats.</p>
+            <ul class="service-features">
+                <li>✅ Android Security</li>
+                <li>✅ iOS Security</li>
+                <li>✅ Mobile App Testing</li>
+            </ul>
+            <a href="contact.html" class="service-btn">Learn More →</a>
+        </div>
+    </section>
+
+    <section class="services-cta">
+        <div class="cta-content">
+            <h2>Ready to Secure Your Organization?</h2>
+            <p>Contact us today for a free consultation</p>
+            <a href="contact.html" class="cta-btn">Get Started</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 SecureWeb. All rights reserved.</p>
+    </footer>
+
+    <!-- 🔥 VULNERABILITY: XSS in Services Page -->
+    <!-- The search bar below is vulnerable to XSS -->
+    <div style="display: none;">
+        <input type="text" id="service-search" placeholder="Search services...">
+        <div id="search-results"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
